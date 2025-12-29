@@ -1,0 +1,3 @@
+#This is the second file 
+echo "Hello this is the second file"
+echo "This is the newly added line in this file"
